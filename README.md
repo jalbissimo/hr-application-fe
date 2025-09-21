@@ -1,4 +1,4 @@
-# customer-notification-ui
+# hr-application-ui
 
 ## Getting Started
 
@@ -20,21 +20,21 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 Go to the root path and build Docker image:
 ```bash
-docker build -t customer-notification-ui .
+docker build -t hr-application-ui .
 ```
 
-Stop running docker containers `customer-notification-ui`:
+Stop running docker containers `hr-application-ui`:
 ```bash
-docker stop customer-notification-ui
+docker stop hr-application-ui
 ```
 Create docker network:
 ```bash
-docker network create cybersecurity-net
+docker network create hr-network
 ```
 
 Run the image you previously built:
 ```bash
-docker run --rm --name customer-notification-ui --net cybersecurity-net -p 3100:3000 -it -m 512m -d customer-notification-ui
+docker run --rm --name hr-application-ui --net hr-network -p 3100:3000 -it -m 512m -d hr-application-ui
 ```
 
 Open [http://localhost:3100](http://localhost:3100) with your browser to see the result.
