@@ -1,0 +1,24 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+
+# log files
+*.log*
+
+# local env files
+.env*.local
+
+# IDE
+.idea
+.vscode
+
+# typescript
+*.tsbuildinfo
+
+# tests
+/.nyc_output/
+/coverage/
+/test-results/
+/test/temp

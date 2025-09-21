@@ -1,0 +1,13 @@
+{
+  "locales": [
+    "en"
+  ],
+  "defaultLocale": "en",
+  "pages": {
+    "*": [
+      "common"
+    ]
+  },
+  "defaultNS": "common",
+  "logBuild": false
+}

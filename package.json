@@ -1,0 +1,47 @@
+{
+  "name": "hr-application-ui",
+  "group": "ai.newwork",
+  "externalName": "hr-application",
+  "port": 3000,
+  "version": "1.0.0",
+  "private": true,
+  "description": "HR Application UI",
+  "main": "src/app/page.tsx",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.10.5",
+    "@emotion/styled": "^11.10.5",
+    "@material-table/core": "^6.4.4",
+    "@mui/icons-material": "5.14.13",
+    "@mui/lab": "^5.0.0-alpha.118",
+    "@mui/material": "5.16.0",
+    "@tanstack/react-query": "^5.66.0",
+    "axios": "^1.8.2",
+    "env-cmd": "^10.1.0",
+    "lodash": "^4.17.21",
+    "next": "14.2.26",
+    "next-auth": "4.24.11",
+    "next-translate": "2.4.4",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-hook-form": "^7.19.5",
+    "react-toastify": "^9.1.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.9.4",
+    "@playwright/test": "^1.50.1",
+    "@types/lodash": "^4.17.15",
+    "@types/node": "^16.11.6",
+    "@types/react": "18.0.20",
+    "lint-staged": "^15.4.1",
+    "next-translate-plugin": "2.4.4",
+    "nyc": "^17.1.0",
+    "patch-package": "^6.4.7",
+    "typescript": "^4.8.3"
+  }
+}
