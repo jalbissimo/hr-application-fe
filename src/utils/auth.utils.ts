@@ -86,13 +86,9 @@ export const authOptions = () => ({
 
             return session;
         },
-        async jwt({token, user, account, trigger, session}) {
+        async jwt({token, user, account}) {
             //will be triggered whenever update() method is used
             //token will be updated with the session object given as param in update() method
-            if (trigger === 'update' && session?.clientId) {
-                token.clientId = session.clientId;
-                return token;
-            }
 
             // only after first login account and user are not null.
             // this is trigger to save first time accessToken and refreshToken
