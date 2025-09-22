@@ -7,9 +7,6 @@
 # log files
 *.log*
 
-# local env files
-.env*.local
-
 # IDE
 .idea
 .vscode
